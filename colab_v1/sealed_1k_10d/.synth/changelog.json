@@ -1,0 +1,97 @@
+{
+  "schema": "synth.asset.changelog/v1",
+  "asset_id": "qualia://poiesis/dr-john-lhotsky-1834/v1",
+  "head_rev": 1,
+  "total_effort_minutes": 0,
+  "revisions": [
+    {
+      "rev_number": 1,
+      "revision_id": "r1",
+      "predecessor_ids": [],
+      "action": "Convert3D",
+      "created_at_epoch_s": 1797935896,
+      "user": {
+        "did": "Timothy Charles Holborn",
+        "display_name": "Timothy Charles Holborn",
+        "role": "Steward",
+        "organization": "Webizen / Qualia",
+        "jurisdiction": "AU",
+        "work_status": "SelfFunded"
+      },
+      "agent": {
+        "agent_id": "agent-synth-mcp",
+        "model_name": "Antigravity Agent",
+        "model_version": "2026-11",
+        "role": "authoring",
+        "within_validated_scope": true
+      },
+      "harness": {
+        "harness_name": "Webizen AI Synth 3D Converter",
+        "synth_version": "0.0.41.32",
+        "synth_binary_sha256": null,
+        "gpu_backend": "native",
+        "quality_profile": "production16"
+      },
+      "source_vibe_sha256": "4bbc013ac94cb0cae09407666f0c5debea146e3c53fc177773ad1128c815e717",
+      "outputs_merkle_root": "1cc0157e04566ca82995a27b136d9c922774ce4376cdea63e8711c14136659e7",
+      "hmc_sha256": null,
+      "epistemic_horizon_q42_sha256": null,
+      "changed_resources": [
+        {
+          "key": "dr_john_lhotsky_1834_1k-archetype.10d",
+          "op": "Added",
+          "old_sha256": null,
+          "new_sha256": "3b39ea7d058e70d862df5cd5953168ce45c137310d488023cb60f281586dd649",
+          "bytes": 5115008
+        },
+        {
+          "key": "textures/tex_00.png",
+          "op": "Added",
+          "old_sha256": null,
+          "new_sha256": "a3907cfe477d47b42fca50f6f5715cbcb9efaaccde5f64d730c0ecb31b87c810",
+          "bytes": 1270411
+        },
+        {
+          "key": "dr_john_lhotsky_1834_1k-provenance.n3",
+          "op": "Added",
+          "old_sha256": null,
+          "new_sha256": "1eb9be4bfec994a9874772809244859ef6674bdf51b6596dab0e944f5dc110c2",
+          "bytes": 1060
+        },
+        {
+          "key": "dr_john_lhotsky_1834_1k-provenance.q42",
+          "op": "Added",
+          "old_sha256": null,
+          "new_sha256": "cccbb780d8e2e714d1cb6333ae7d96e7dd1d7d5539cda9ec727c1989da9262db",
+          "bytes": 2220
+        },
+        {
+          "key": "manifest.q42.yaml",
+          "op": "Added",
+          "old_sha256": null,
+          "new_sha256": "79f3197bbdeff7dab287184912efdbd1157cfd2f2fbb129c459dd75c596624eb",
+          "bytes": 1298
+        }
+      ],
+      "economics": {
+        "human_effort_minutes": 0,
+        "capital_advanced_cents": 0,
+        "reimbursable_expense_cents": 0,
+        "currency": "AUD",
+        "work_status": "SelfFunded",
+        "input_tokens": null,
+        "output_tokens": null,
+        "reasoning_tokens": null,
+        "local_inference": false,
+        "wall_time_ms": 0,
+        "asset_work_units": 0,
+        "peak_ram_bytes": 0,
+        "estimated_energy_joules": null
+      },
+      "license_contract_digest": "4f8cf06dc88ec542db46977246664b4840650827ea0884465dddc2d8b26b65ee",
+      "revision_commitment_sha256": "aeed4175bf2ebab5c8e91e794de3ae002e5242ab9f2acd796904d8b6676a49ef",
+      "attestation_kind": "host_build_attestation",
+      "summary": "Converted 3D asset C:\\github\\poiesis\\dr-john-lhotsky-1834\\colab_v1\\dr_john_lhotsky_1834_1k.glb under license CC-BY-NC-ND-4.0"
+    }
+  ]
+}
